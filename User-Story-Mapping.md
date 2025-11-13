@@ -1,1 +1,2 @@
-![GarageID](https://github.com/user-attachments/assets/1731e3ee-cc3d-4ef7-81ef-717f61c0b31e)
+![User story mapping](https://github.com/user-attachments/assets/5d95cb87-0f9b-4189-8e9b-dfeae3ce3813)
+
