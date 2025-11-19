@@ -5,7 +5,7 @@
 
 | Código | Descripción | Issue |
 |--------|-------------|--------|
-| RF001 | El sistema debe permitir registrar nuevos usuarios, iniciar sesión, recuperar contraseña y asignar roles (usuario, operador, administrador). | [HU001](https://github.com/migueltovarb/ISWDISENO202502-1JUanM776/issues/1) [HU002](https://github.com/migueltovarb/ISWDISENO202502-1JUanM776/issues/1)|
+| RF001 | El sistema debe permitir registrar nuevos usuarios, iniciar sesión, recuperar contraseña y asignar roles (usuario, operador, administrador). | [HU001](https://github.com/migueltovarb/ISWDISENO202502-1JUanM776/issues/1) [HU002](https://github.com/migueltovarb/ISWDISENO202502-1JUanM776/issues/2)|
 | RF002 | Los usuarios deben poder registrar, editar o eliminar uno o varios vehículos con sus datos completos (placa, tipo, marca, modelo, color, propietario). | [Ver Issue](https://github.com/migueltovarb/ISWDISENO202502-1JUanM776/issues/1) |
 | RF003 | El sistema debe permitir registrar y administrar parqueaderos con su nombre, ubicación, capacidad y horarios. | [Ver Issue](https://github.com/migueltovarb/ISWDISENO202502-1JUanM776/issues/1) |
 | RF004 | Los usuarios podrán crear, consultar, modificar o cancelar reservas indicando fecha, hora, duración y vehículo asociado. | [Ver Issue](https://github.com/migueltovarb/ISWDISENO202502-1JUanM776/issues/1) |
