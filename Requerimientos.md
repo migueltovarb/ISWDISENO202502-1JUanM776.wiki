@@ -1,3 +1,7 @@
+## Requerimientos Funcionales.
+
+---
+
 
 * RF001: El sistema debe permitir registrar nuevos usuarios, iniciar sesión, recuperar contraseña y asignar roles (usuario, operador, administrador).
 * RF002: Los usuarios deben poder registrar, editar o eliminar uno o varios vehículos con sus datos completos (placa, tipo, marca, modelo, color, propietario).
