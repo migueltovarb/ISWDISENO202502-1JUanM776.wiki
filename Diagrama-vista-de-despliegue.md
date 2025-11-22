@@ -1,1 +1,1 @@
-![Diagrama de despliegue](https://github.com/user-attachments/assets/40cc361f-a8e8-46ef-b63b-79487dd00bd8)
+<img width="842" height="1282" alt="Diagrama de despliegue" src="https://github.com/user-attachments/assets/9a89dc5f-367d-42b2-937d-5a6214ff18f3" />
